@@ -193,6 +193,7 @@
   "remoteUser": "jovyan",
 
   "runArgs": [
+    "--platform=linux/amd64",
     "--name=${localWorkspaceFolderBasename}-devcontainer",
     "--hostname=codespace-${localWorkspaceFolderBasename}"
   ],
